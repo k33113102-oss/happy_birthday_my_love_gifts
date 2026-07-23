@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday My Love 💙</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Thai",sans-serif;background:linear-gradient(135deg,#dff4ff,#fff,#cfeeff);color:#24415a}.screen{min-height:100vh;display:none;align-items:center;justify-content:center;padding:20px}.active{display:flex}.card{width:min(720px,100%);background:#fffffff2;border-radius:30px;padding:30px 22px;box-shadow:0 20px 60px #3070962e;text-align:center}h1,h2{color:#397da8}h1{font-size:clamp(30px,8vw,55px)}h2{font-size:clamp(25px,6vw,40px)}p{line-height:1.9}button{border:0;border-radius:999px;padding:14px 25px;background:#4d9bc7;color:white;font-size:17px;font-weight:bold;cursor:pointer;margin:5px}.small{font-size:14px;color:#7895a7}.error{color:#df6675;min-height:25px}.cake{font-size:110px}.candles{display:flex;justify-content:center;gap:10px;min-height:55px;margin:15px}.candle{font-size:42px;cursor:pointer;transition:.3s}.gift-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:22px 0}.gift{background:#eef9ff;border-radius:22px;padding:18px;min-height:120px;display:flex;align-items:center;justify-content:center;flex-direction:column}.gift button{font-size:30px;background:transparent;box-shadow:none;padding:5px}.gift p{margin:8px 0;font-size:16px}.letter{background:#fffaf0;border-radius:24px;padding:22px;text-align:left;white-space:pre-line;line-height:2.05;font-size:17px;max-height:62vh;overflow:auto}.final{font-size:22px;line-height:1.8;color:#397da8}.confetti{font-size:42px}.heart{position:fixed;bottom:-30px;font-size:24px;animation:float 7s linear infinite;opacity:.7}@keyframes float{to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+<body>
+<div class="screen active"><div class="card"><div class="confetti">💙✨💙</div><h1>Happy Birthday My Love</h1><p>มีของขวัญเล็ก ๆ ที่น้องตั้งใจทำให้อ้วน<br>แต่ก่อนจะเปิด ต้องใส่รหัสลับของเราก่อนนะ 🤫</p><input id="pin" type="password" inputmode="numeric" maxlength="6" placeholder="••••••" style="padding:15px;border:2px solid #b9dff1;border-radius:18px;text-align:center;font-size:22px;letter-spacing:6px;width:280px;max-width:100%"><p class="small">คำใบ้: วันสำคัญของเราสองคน 💙</p><p class="error" id="error"></p><button onclick="unlock()">🔓 เปิดเซอร์ไพรส์</button></div></div>
+
+<div class="screen"><div class="card"><div class="confetti">🎂💙🎂</div><h2>Happy Birthday อ้วนนนน</h2><p>วันนี้วันเกิดอ้วนแล้ววว<br>ช่วยน้องปักเทียนให้อ้วนหน่อยได้มั้ย 🕯️</p><div class="cake">🎂</div><div class="candles" id="candles"></div><p id="candleText">กดเทียนทีละเล่มให้ครบ 3 เล่มนะ</p><button id="blow" style="display:none" onclick="go(3)">💨 เป่าเทียน</button></div></div>
+
+<div class="screen"><div class="card"><div class="confetti">✨🕯️✨</div><h2>อธิษฐานก่อนนะอ้วน</h2><p>ขอให้คำอธิษฐานของอ้วนเป็นจริงทุกอย่างเลยนะ 💙</p><button onclick="go(4)">พร้อมแล้ว 💨</button></div></div>
+
+<div class="screen"><div class="card"><div class="confetti">🎁🎁🎁</div><h2>ของขวัญจากน้องถึงอ้วน</h2><p>มีของขวัญ 5 กล่องให้อ้วนเปิดทีละกล่องนะ 💙</p><div class="gift-grid" id="gifts"></div><button id="letterBtn" style="display:none" onclick="go(5)">💌 เปิดจดหมายจากน้อง</button></div></div>
+
+<div class="screen"><div class="card"><div class="confetti">💌💙💌</div><h2>จดหมายจากน้องถึงอ้วน</h2><div class="letter">Happy Birthday  สุขสันวันเกิดนะอ้วนน🍰💙
+ขอบคุณที่เข้ามาเป็นส่วนหนึ่งและเป็นทุกอย่างในชีวิตน้องง
+ขอบคุณสำหรับทุกช่วงเวลาที่เรามีและได้ใช้ร่วมกัน
+ทั้งวันที่มีความสุข วันที่เราหัวเราะด้วยกัน
+และวันที่เราไม่เข้าใจกัน ทะเลาะกันแต่เราก็ไม่ทิ้งกันไปไหน
+ขอบคุณที่คอยซัพพอร์ตน้องในทุกๆเรื่อง
+ขอบคุณทุกๆอย่างเลยน่าาที่รัก
+น้องอยากให้อ้วนรู้ว่าอ้วนอะเป็นคนสำคัญกับน้องมากๆเลยนะ 
+เป็นทั้งพี่ที่คอยเตือน เป็นทั้งน้องเวลาโดนน้องดุ5555 และเป็นทั้งเพื่อน 
+เป็นพื้นที่ปลอดภัยของน้องที่น้องกล้าเปิดใจเล่าในทุกๆเรื่อง
+น้องขอโทษอ้วนจากใจจริงๆ ขอโทษที่ทำตัวแย่ นิสัยแย่ๆ ขอโทษที่ทำให้อ้วนไม่เชื่อใจน้อง 
+ขอโทษทุกๆเรื่องที่ทำให้อ้วนเสียใจและผิดหวัง น้องรักอ้วนมากๆเลยนะ ไม่เคยคิดจริงๆว่าจะมีคนอื่นให้อ้วนดูโง่ อ้วนทำใจให้สบายได้เลยยยย
+พูดมาเยอะล๊าา มาอวยพรดีฟ่าาาา
+น้องขอให้ปีนี้ เป็นปีที่21ที่ดีนะ
+ขอให้อ้วนมีความสุขในทุกๆวัน
+มีแต่คนรักคนเอ็นดู 
+ขอให้ปีนี้งานปังๆ เงินเยอะๆ ผ่อนรถได้ครบไวๆ
+ขอให้สุขภาพร่างกายแข็งแรง อยู่กับน้องไปนานแสนนานนน
+ขอให้อ้วนไม่เหนื่อย 
+และก็ ไม่ว่าจะเจออะไร ไม่ว่าอะไรจะเกิดขึ้น
+น้องจะอยู่ข้างๆอ้วนเสมอนะ จะไม่อยู่ต่อเมื่ออ้วนไล่น้องไป
+สุดท้ายยนี้ สุขสันวันเกิดนะคนเก่งของน้อง😻😻
+น้องรักอ้วนที่สุดในโลกเลยน่าาาา รักมากๆสุดหัวใจ</div><br><button onclick="go(6)">อ่านจบแล้ว 💙</button></div></div>
+
+<div class="screen"><div class="card"><div class="confetti">🎂🎉💙🎉🎂</div><h1>Happy Birthday My Love</h1><p class="final">สุขสันต์วันเกิดนะคนเก่งของน้อง 😻😻<br>น้องรักอ้วนที่สุดในโลกเลยน่าาาา<br><b>รักมากๆสุดหัวใจ 💙</b></p><p>— จากน้อง ถึงอ้วน 💙</p></div></div>
+
+<script>
+const screens=[...document.querySelectorAll(".screen")];
+function go(n){screens.forEach((s,i)=>s.classList.toggle("active",i===n-1));scrollTo(0,0)}
+function unlock(){if(document.getElementById("pin").value==="260666"){go(2);setupCandles()}else document.getElementById("error").textContent="อุ๊บส์! ลองนึกดี ๆ อีกครั้งนะ 🤭"}
+document.getElementById("pin").addEventListener("keydown",e=>{if(e.key==="Enter")unlock()})
+let count=0;
+function setupCandles(){let b=document.getElementById("candles");b.innerHTML="";count=0;for(let i=0;i<3;i++){let c=document.createElement("span");c.className="candle";c.textContent="🕯️";c.onclick=()=>{if(!c.dataset.done){c.dataset.done=1;c.style.transform="translateY(-10px)";count++;if(count===3){document.getElementById("candleText").textContent="เก่งมากกก! อธิษฐานแล้วเป่าเทียนได้เลย 💙";document.getElementById("blow").style.display="inline-block"}}};b.appendChild(c)}}
+const giftTexts=["ขอบคุณ 💙","ความทรงจำ 🥰","คำขอโทษ 🥹","คำสัญญา 🤝","คำอวยพร 🎂"];
+function setupGifts(){let g=document.getElementById("gifts"),opened=0;g.innerHTML="";giftTexts.forEach((t,i)=>{let d=document.createElement("div");d.className="gift";d.innerHTML='<button>🎁</button><b>กล่องที่ '+(i+1)+'</b>';d.onclick=()=>{if(!d.dataset.open){d.dataset.open=1;opened++;d.innerHTML='<div style="font-size:28px">💙</div><p>'+t+'</p>';if(opened===5)document.getElementById("letterBtn").style.display="inline-block"}};g.appendChild(d)})}
+setupGifts();
+</script>
+</body></html>
